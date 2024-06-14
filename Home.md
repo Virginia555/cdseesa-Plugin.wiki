@@ -27,7 +27,7 @@ Therefore, the command prompt will open and display : `Running on http://127.0.0
 - The application has been developed using the Flask framework for creating the web interface.
 - For further information on using the application and technical details, refer to the documentation within the repository or contact the developers.
 
-[Go to the next page ](https://github.com/Virginia555/cdse-simpleplugin/wiki/Hands%E2%80%90on)
+[Go to the next page ](https://github.com/Virginia555/cdseesa-Plugin/wiki/Hands%E2%80%90on)
 
 
 
